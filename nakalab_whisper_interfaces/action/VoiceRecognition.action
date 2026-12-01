@@ -1,0 +1,10 @@
+string lang
+float32 max_duration 30.0
+float32 timeout 3.0
+bool single_utterance true
+---
+bool success
+string result
+---
+int8 status
+string text
